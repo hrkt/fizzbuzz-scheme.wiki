@@ -7,6 +7,10 @@ Welcome to the fizzbuzz-scheme wiki!
 - [Man page of Gauche](https://practical-scheme.net/gauche/memo-j.html)
 - [R5RS](https://schemers.org/Documents/Standards/R5RS/HTML/r5rs.html)
 
+## Learning Scheme
+
+- [Video Lectures by Hal Abelson and Gerald Jay Sussman '86](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/)
+
 ## Other Implementations
 
 - [lis.py - a scheme interpreter written in Python](http://norvig.com/lispy.html)
