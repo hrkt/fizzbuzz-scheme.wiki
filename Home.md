@@ -10,5 +10,4 @@ Welcome to the fizzbuzz-scheme wiki!
 ## Other Implementations
 
 - [lis.py - a scheme interpreter written in Python](http://norvig.com/lispy.html)
-
-
+- [lis.py version 2] (http://norvig.com/lispy2.html)
