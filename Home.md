@@ -10,6 +10,7 @@ Welcome to the fizzbuzz-scheme wiki!
 ## Learning Scheme
 
 - [Video Lectures by Hal Abelson and Gerald Jay Sussman '86](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/)
+- [An Introduction to Scheme and its Implementation](https://www.cs.rpi.edu/academics/courses/fall00/ai/scheme/reference/schintro-v14/schintro_toc.html)
 
 ## Other Implementations
 
