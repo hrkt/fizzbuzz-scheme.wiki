@@ -3,6 +3,7 @@ Welcome to the fizzbuzz-scheme wiki!
 # Testing
 
 - [use "expect" of Jest](https://jestjs.io/docs/expect)
+- Coverage reports are made and saved in each build's artifact using [Report LCOV](https://github.com/marketplace/actions/report-lcov#common-workflow)
 
 # Appendix
 
