@@ -1,5 +1,9 @@
 Welcome to the fizzbuzz-scheme wiki!
 
+# Testing
+
+- [use "expect" of Jest](https://jestjs.io/docs/expect)
+
 # Appendix
 
 ## Specifications
