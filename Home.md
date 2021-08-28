@@ -12,6 +12,9 @@ Welcome to the fizzbuzz-scheme wiki!
 - [Video Lectures by Hal Abelson and Gerald Jay Sussman '86](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/)
 - [An Introduction to Scheme and its Implementation](https://www.cs.rpi.edu/academics/courses/fall00/ai/scheme/reference/schintro-v14/schintro_toc.html)
 
+## List of R5RS procedure 
+
+- [R5RS list in practical-scheme.net](https://practical-scheme.net/wiliki/schemexref.cgi?R5RS)
 ## Other Implementations
 
 - [lis.py - a scheme interpreter written in Python](http://norvig.com/lispy.html)
