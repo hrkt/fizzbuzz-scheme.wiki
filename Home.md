@@ -11,7 +11,7 @@ Welcome to the fizzbuzz-scheme wiki!
 
 - [Man page of Gauche](https://practical-scheme.net/gauche/memo-j.html)
 - [R5RS](https://schemers.org/Documents/Standards/R5RS/HTML/r5rs.html)
-- [R4Rs](https://www.cs.cmu.edu/Groups/AI/html/r4rs/r4rs_toc.html)
+- [R4RS](https://www.cs.cmu.edu/Groups/AI/html/r4rs/r4rs_toc.html)
 
 ## Learning Scheme
 
