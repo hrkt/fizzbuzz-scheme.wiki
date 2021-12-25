@@ -30,3 +30,10 @@ Welcome to the fizzbuzz-scheme wiki!
 ## Scheme Libraries
 
 - [SRFI](https://srfi.schemers.org/srfi-1/srfi-1.html)
+
+## indivisual procedures / concepts
+
+### Multi Values
+
+- [Scheme:多値](https://practical-scheme.net/wiliki/wiliki.cgi?Scheme%3A%E5%A4%9A%E5%80%A4)
+
